@@ -136,7 +136,6 @@ AlifeCompanions/gamedata/
   configs/
     mod_system_companions.ltx     DLTX: the dialog and profile files, the two creature sections and their immunities
     gameplay/                     the character, profile and dialog XML for each companion
-    misc/squad_descr/, scripts/   squad_anna and its logic, which no script spawns
     ui/textures_descr/            Anna's icon
     text/eng                      the dialog and MCM strings
 ```

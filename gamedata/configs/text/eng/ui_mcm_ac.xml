@@ -37,7 +37,7 @@
 		<text>Enable Debug Logging</text>
 	</string>
 	<string id="ui_mcm_general_debug_log_desc">
-		<text>Write detailed logs to appdata/logs/sc.log for troubleshooting.</text>
+		<text>Write detailed logs to appdata/logs/alifecompanions.log for troubleshooting.</text>
 	</string>
 
 	<!-- ==================== COMMON HEADERS ==================== -->
