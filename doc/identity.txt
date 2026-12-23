@@ -1,0 +1,4 @@
+summary   Custom companions for STALKER Anomaly, no quest gates. Talk and recruit: each companion has her own location, terms, and price, through the standard Anomaly companion system. Permadeath, dead stays dead. Engine-native, performant, save-safe.
+motto     none
+keywords  companions, permadeath, no quest gates  (Damian 2026-09-19)
+essence   Talk and recruit. Permadeath keeps it real.
